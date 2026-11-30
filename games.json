@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "sources": {
     "PlayStation": "https://psnprofiles.com/MayoTheCondiment",
     "Steam": "https://steamcommunity.com/id/maondas/",
@@ -7,6 +7,18 @@
     "Nintendo": "Added by hand"
   },
   "games": [
+    {
+      "title": "Ball x Pit",
+      "platform": "PlayStation",
+      "system": "PS5",
+      "status": "beaten",
+      "proof": "Ballbylon Has Risen (complete the game)",
+      "lastPlayed": "2026-11",
+      "platinum": false,
+      "note": "",
+      "cover": "covers/psn/36781.webp",
+      "coverFit": "square"
+    },
     {
       "title": "Stellar Blade",
       "platform": "PlayStation",
