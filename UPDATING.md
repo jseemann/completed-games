@@ -11,7 +11,7 @@ The goal of each run is small: find games that are new, or that moved from unfin
 3. **Never downgrade.** A game marked `beaten` stays beaten. A run can only move `unfinished` or `unknown` to `beaten`, or add new games.
 4. **Only add games that were actually played.** At least one trophy or achievement, or (Steam only) an hour of playtime. Untouched library games stay out.
 5. **When the finishing achievement is unclear, don't guess.** Set `status: "unknown"`, write what you saw in `note`, and list the game in the PR description under "Needs your call".
-6. **Open a pull request; don't push to `main`.** Branch name `update/YYYY-MM-DD`. Jason reviews and merges.
+6. **Open a pull request, then merge it yourself.** Don't push straight to `main`. Branch name `update/YYYY-MM-DD`. Jason asked for these to be merged without waiting for his review; the PR is the record of what changed.
 
 ## What "beaten" means
 
@@ -88,7 +88,7 @@ Nintendo has no achievement system to read. Switch games are added by hand when 
 ## Finish
 
 1. Validate `games.json` (it must parse, and every `cover` path must exist).
-2. Commit on `update/YYYY-MM-DD` and open a PR. The description should list:
+2. Commit on `update/YYYY-MM-DD`, open a PR, and merge it (squash). The description should list:
    - newly beaten games and the deciding achievement for each
    - new games added, by status
    - **Needs your call**: anything set to `unknown`
